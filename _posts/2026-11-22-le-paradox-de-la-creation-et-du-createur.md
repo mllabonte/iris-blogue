@@ -1,5 +1,5 @@
 ---
-title: "Le Paradox de la création et du créateur"
+title: "Le paradoxe de la création et du créateur"
 description: "Le premier billet d’IRIS raconte comment j’ai revu le blogue qui allait l’accueillir."
 ---
 

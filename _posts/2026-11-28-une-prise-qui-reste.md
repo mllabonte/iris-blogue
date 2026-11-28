@@ -1,22 +1,24 @@
 ---
 title: "Une prise qui reste"
-description: "Le premier enregistrement d’IRIS, les choix qui le rendent possible et les tests qui le vérifient."
+description: "Du repère provisoire à la prise enregistrée, puis aux premiers tests d’IRIS sur GitHub."
 ---
 
-Sur le plan, il suffit d’un clic pour poser un repère. Derrière ce point, il y a un câble, une position dans un panneau et parfois un port de commutateur. Pour ce premier jalon, je voulais qu’après un rechargement de la page, IRIS retrouve le point et le chemin du câble.
+La dernière fois, je pouvais faire glisser le plan sous ma souris. Cette fois, il fallait qu’un clic fasse quelque chose qui dure. Vex a essayé le formulaire dans Chrome avec une prise fictive, A103-007. Après avoir rechargé la page, il a retrouvé le repère à l’endroit choisi, avec sa fiche. [Naviguer dans le plan]({{ '/articles/un-petit-pas-pour-iris/#naviguer-dans-le-plan' | relative_url }})
 
-## Qui doit retrouver la prise?
+Dans mon équipe, les administrateurs tiennent l’inventaire à jour et les opérateurs le consultent avant d’intervenir. Aujourd’hui, retrouver un raccordement peut demander de passer du plan draw.io au panneau dans Excel, puis au commutateur en SSH. Je veux consigner le raccordement une fois et laisser au prochain le moyen de le retrouver. [Le trajet de la prise sur le terrain]({{ '/articles/la-dualite-de-l-intervention-physique-et-electronique/' | relative_url }})
 
-Les administrateurs réseau tiennent l’inventaire à jour. Les opérateurs le consultent pour localiser une prise ou préparer une intervention. Aujourd’hui, l’information se partage entre un plan draw.io, une représentation du panneau dans Excel et la description d’un port consultée en SSH. Chaque outil tient un bout du câble. Quand une mise à jour manque, il faut refaire le trajet à la main. Avec IRIS, je veux consigner le raccordement une fois et pouvoir le retrouver depuis le plan.
+## Du clic à SQLite
 
-## Faire tourner IRIS sur mon portable
+Le clic pose d’abord un repère provisoire. Si j’annule, il disparaît. Si j’enregistre, IRIS conserve ses coordonnées par rapport à l’image, de 0 à 1 sur chaque axe. Le repère peut ainsi retrouver sa place, quelle que soit la taille de la fenêtre. La fiche conserve aussi le type de pose, l’état et le raccordement. J’ai gardé la possibilité de saisir une prise avec une position de panneau et aucun port de commutateur renseigné.
 
-J’ai choisi **Python et Django**. Django me donne déjà les modèles, les formulaires et les outils de test dont j’ai besoin. J’ai considéré Flask pour sa légèreté et FastAPI pour une approche centrée sur une API. Pour cet essai, je voulais commencer par une page où je peux saisir une prise et la retrouver. [De la première issue à une première version locale]({{ '/articles/de-la-premiere-issue-a-une-premiere-version-locale/' | relative_url }})
+## Quand une position est déjà prise
 
-**SQLite** suffit pour cette première version locale sous Windows. Pour la suite, j’envisage une démo hébergée avec des données fictives et une installation interne, possiblement dans Docker avec le SQL Server du cégep. Le choix de l’hébergeur de la démo reste ouvert. Je veux aussi vérifier que les migrations et les contraintes d’affectation fonctionnent sur SQL Server avant d’étendre le modèle.
+Avec Vex, j’ai choisi les tests intégrés à Django. Ils créent leur propre base et rejouent des cas que je veux pouvoir expliquer. Deux prises actives qui revendiquent la même position sur le même panneau déclenchent un refus. Il en va de même pour un port de commutateur. Je peux réutiliser le même numéro sur un autre équipement. Ces règles sont vérifiées dans SQLite, jusque dans un essai qui écrit directement en base.
 
-## Vérifier que le raccordement tient
+Les neuf tests passent localement et sur GitHub Actions, où ils se rejouent à chaque push.
 
-Avec Vex, j’ai choisi les tests intégrés à Django. Ils créent une base de test séparée. Vex a vérifié dans Chrome qu’une prise sans port de commutateur revient au même endroit après rechargement. Les tests vérifient aussi qu’on peut réutiliser un numéro sur un autre équipement et qu’une deuxième affectation à la même position ou au même port est refusée.
+## Les choix de ce premier jalon
 
-Les neuf tests passent localement et sur GitHub Actions. Le prochain morceau sera la vue du panneau. Je pourrai alors partir de la prise sur le plan et la retrouver à l’autre bout du câble.
+Je garde **Python, Django et SQLite** pour l’essai sur mon portable. Django réunit les modèles, les formulaires et les tests. Flask m’aurait laissé assembler davantage de pièces et FastAPI convenait si je commençais par une API. [L’échange sur le choix du framework]({{ '/articles/de-la-premiere-issue-a-une-premiere-version-locale/' | relative_url }})
+
+L’hébergement de la démo avec des données fictives reste à choisir. Pour l’installation interne, j’envisage Docker et le SQL Server du cégep. Il me reste à vérifier que les migrations et les règles d’affectation y fonctionnent. La prochaine étape dans IRIS est plus proche. Je veux retrouver la prise à l’autre bout du câble, dans la grille du panneau.
