@@ -15,7 +15,21 @@ Le clic pose d’abord un repère provisoire. Si j’annule, il disparaît. Si j
 
 Avec Vex, j’ai choisi les tests intégrés à Django. Ils créent leur propre base et rejouent des cas que je veux pouvoir expliquer. Deux prises actives qui revendiquent la même position sur le même panneau déclenchent un refus. Il en va de même pour un port de commutateur. Je peux réutiliser le même numéro sur un autre équipement. Ces règles sont vérifiées dans SQLite, jusque dans un essai qui écrit directement en base.
 
-Les neuf tests passent localement et sur GitHub Actions, où ils se rejouent à chaque push.
+Les neuf premiers tests passent localement et sur GitHub Actions, où ils se rejouent à chaque push.
+
+## Ce que je laisse sur le plan
+
+*Suite du 28 novembre 2026.*
+
+J’ai séparé le local du numéro. Le local passe en majuscules et `38` devient `038`. À l’écran, le plan porte ce numéro court. Un clic ouvre la fiche, où je retrouve le local. Pour le brassage, je saisis le numéro du commutateur, son module et le port un champ à la fois. Le module commence à `1`. Si je tape `49` comme numéro de port, le formulaire me le signale tout de suite.
+
+Deux prises rapprochées suffisaient à montrer que l’étiquette débordait trop à droite. Vex a mesuré l’espace occupé au zoom de travail. Avec le carré aux coins arrondis, la largeur est passée de 53 à 30 pixels. Je peux donc voir le numéro quand je travaille sur une zone précise. En vue d’ensemble, les carrés restent cliquables et le numéro apparaît sur la prise que je sélectionne.
+
+## Lire le résultat des tests
+
+En ouvrant GitHub Actions, j’ai compté onze lignes. Je cherchais les douze tests d’IRIS. Je voulais comprendre ce que GitHub avait réellement vérifié après mon push.
+
+Les onze lignes étaient les étapes du job. Il y avait entre autres l’installation de Python, la vérification des migrations et **Exécuter les tests Django**. C’est dans cette dernière étape que tournent les douze tests d’IRIS. J’ai demandé à Vex d’afficher le détail. Avec `--verbosity 2`, le journal donne maintenant le nom et le résultat de chaque test. Je peux suivre une règle que j’ai définie, comme le refus d’un port déjà assigné, jusqu’au résultat du test qui la vérifie.
 
 ## Les choix de ce premier jalon
 
