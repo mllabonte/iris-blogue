@@ -5,7 +5,7 @@ description: "Un échange avec Codex sur les premières issues d’IRIS, les pr�
 
 Je venais de classer les premières issues d’IRIS. Au moment d’en créer une sur GitHub, j’ai buté sur quelque chose de plus concret. Comment savoir ce qu’on veut tester quand on n’a encore jamais vu l’application à l’écran?
 
-*J’ai condensé et reformulé les échanges ci-dessous pour le blogue, en gardant l’ordre des questions et des réponses.* [Montrer plutôt que raconter, INF 1410](https://cjauvin.github.io/inf1410-teluq/docs/travaux-not%C3%A9s/#montrer-plut%C3%B4t-que-raconter)
+*J’ai condensé et reformulé les échanges ci-dessous pour le blogue, en gardant l’ordre des questions et des réponses.*
 
 ## Créer la première issue
 
