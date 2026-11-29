@@ -45,7 +45,8 @@ Au cégep, je considère deux façons de faire tourner l’application en intern
 
 En suivant une prise, je peux remonter du repère à l’issue qui l’a fait naître et descendre jusqu’aux tests qui vérifient son raccordement. J’ai réuni ce cheminement dans une carte. La ligne du haut renvoie aux billets. Celle du bas explique chacun des douze tests et le résultat attendu.
 
-[Télécharger la carte « Comprendre IRIS » (.xmind)]({{ '/assets/livrables/comprendre-iris.xmind' | relative_url }})
+- [Lire la carte « Comprendre IRIS » en PDF]({{ '/assets/livrables/comprendre-iris.pdf' | relative_url }}) pour voir l’ensemble, puis suivre les étapes et leurs liens.
+- [Télécharger la carte complète (.xmind)]({{ '/assets/livrables/comprendre-iris.xmind' | relative_url }}) pour explorer les branches dans Xmind.
 
 Les liens de la carte vers le code et les issues s’ouvrent avec un accès au dépôt privé d’IRIS.
 
