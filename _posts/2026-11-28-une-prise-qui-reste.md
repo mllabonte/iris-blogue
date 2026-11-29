@@ -33,6 +33,20 @@ Les onze lignes étaient les étapes du job. Il y avait entre autres l’install
 
 ## Les choix de ce premier jalon
 
-Je garde **Python, Django et SQLite** pour l’essai sur mon portable. Django réunit les modèles, les formulaires et les tests. Flask m’aurait laissé assembler davantage de pièces et FastAPI convenait si je commençais par une API. [L’échange sur le choix du framework]({{ '/articles/de-la-premiere-issue-a-une-premiere-version-locale/' | relative_url }})
+Je démarre avec **Python et Django**. La première fonction d’IRIS part d’un formulaire, écrit une prise en base puis l’affiche sur le plan. Django réunit les outils pour relier ces gestes et tester le parcours. Flask m’aurait laissé assembler davantage de pièces. FastAPI aurait eu du sens en commençant par une API. [L’échange sur le choix du framework]({{ '/articles/de-la-premiere-issue-a-une-premiere-version-locale/' | relative_url }})
 
-L’hébergement de la démo avec des données fictives reste à choisir. Pour l’installation interne, j’envisage Docker et le SQL Server du cégep. Il me reste à vérifier que les migrations et les règles d’affectation y fonctionnent. La prochaine étape dans IRIS est plus proche. Je veux retrouver la prise à l’autre bout du câble, dans la grille du panneau.
+### Où faire tourner IRIS ?
+
+Pour l’instant, Django tourne sur mon portable et **SQLite** garde les prises de démonstration dans un fichier. GitHub Pages héberge le blogue. Pour la livraison finale, je prévois une démo en ligne avec des données fictives, accessible sans installation. Il reste à choisir où l’héberger et à vérifier comment les données de la démo seront conservées entre les déploiements.
+
+Au cégep, je considère deux façons de faire tourner l’application en interne, directement sur un serveur Windows ou dans un conteneur Docker. Le cégep a déjà SQL Server. Avant de retenir cette base pour IRIS, je veux vérifier sur une instance d’essai que les migrations s’appliquent et que les règles de raccordement tiennent, notamment quand plusieurs prises restent sans port assigné.
+
+## Du besoin au test, sur une carte
+
+En suivant une prise, je peux remonter du repère à l’issue qui l’a fait naître et descendre jusqu’aux tests qui vérifient son raccordement. J’ai réuni ce cheminement dans une carte. La ligne du haut renvoie aux billets. Celle du bas explique chacun des douze tests et le résultat attendu.
+
+[Télécharger la carte « Comprendre IRIS » (.xmind)]({{ '/assets/livrables/comprendre-iris.xmind' | relative_url }})
+
+Les liens de la carte vers le code et les issues s’ouvrent avec un accès au dépôt privé d’IRIS.
+
+La prochaine étape se trouve à l’autre bout du câble. Je veux retrouver la prise dans la grille du panneau.
