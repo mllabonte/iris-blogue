@@ -41,6 +41,8 @@ Pour l’instant, Django tourne sur mon portable et **SQLite** garde les prises 
 
 Au cégep, je considère deux façons de faire tourner l’application en interne, directement sur un serveur Windows ou dans un conteneur Docker. Le cégep a déjà SQL Server. Avant de retenir cette base pour IRIS, je veux vérifier sur une instance d’essai que les migrations s’appliquent et que les règles de raccordement tiennent, notamment quand plusieurs prises restent sans port assigné.
 
+Après le retour sur le jalon, j’ai voulu comprendre ce qui devait changer dans la configuration de Django avant de mettre la démo en ligne.
+
 ## Du besoin au test, sur une carte
 
 En suivant une prise, je peux remonter du repère à l’issue qui l’a fait naître et descendre jusqu’aux tests qui vérifient son raccordement. J’ai réuni ce cheminement dans une carte. La ligne du haut renvoie aux billets. Celle du bas explique chacun des douze tests et le résultat attendu.
