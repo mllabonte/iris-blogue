@@ -3,7 +3,11 @@ title: "La position, le geste, le réflexe..."
 description: "Dans IRIS, la fiche donne une place au bouton Déplacer. Le réflexe ramène la souris sur le plan."
 ---
 
-Je pensais surtout à la place du bouton **Déplacer**. En dessinant le plan et la fiche côte à côte, j’ai compris que la place d’un bouton dit aussi sur quoi il agit. J’ajoute une prise depuis le plan, là où je cherche sa place. Je déplace une prise depuis sa fiche, là où je vois déjà laquelle j’ai choisie. Cet échange avec Vex revient sur ces choix et sur le rôle du clic droit.
+Je pensais surtout à la place du bouton **Déplacer**. En dessinant le plan et la fiche côte à côte, j’ai compris que la place d’un bouton dit aussi sur quoi il agit. J’ajoute une prise depuis le plan, là où je cherche sa place. Je déplace une prise depuis sa fiche, là où je vois déjà laquelle j’ai choisie. 
+
+Cet échange intégral avec Vex revient sur ces choix qui paraissent anodins à première vue, mais qui sont chargés d'importance pour la personne qui les exploite.
+
+## La conversation :
 
 > Je veux travailler sur l'Issue #6 - Déplacer une prise réseau. Comment vois-tu ceci? Pour information, le bouton "Ajouter une prise" est tout de même simple et il est toujours présent, mais il y aurait d'autres avenues, comme le clic droit par exemple, si Django peut capter l'action. Il y a aussi le boîte à outils qui regroupe les actions possibles. Il faut garder en tête que si nous ajoutons un nouveau droit ou un nouveau rôle, le visuel ne doit pas changer et tout redessiner. As-tu des idées? Je veux quelque chose de moderne et surtout intuitif.
 
