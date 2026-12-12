@@ -1,5 +1,6 @@
 ---
 title: "La même porte, partout"
+date: 2026-12-12 08:46:14 -0500
 description: "Des comptes aux râteliers, j’ai appris à faire de la navigation une partie du travail plutôt qu’un détour."
 ---
 

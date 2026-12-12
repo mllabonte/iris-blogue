@@ -1,5 +1,6 @@
 ﻿---
 title: "Ce que le plan m’a appris"
+date: 2026-12-12 09:12:51 -0500
 description: "Bilan du jalon 2. Du plan par tuiles au brassage, les essais ont précisé le modèle de données et les chemins de navigation."
 ---
 
