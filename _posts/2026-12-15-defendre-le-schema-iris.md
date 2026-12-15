@@ -200,4 +200,6 @@ Oui, tu es prêt sur ces points. Je peaufinerais quatre formulations pour l’en
 
 À l’oral, garde tes mots. Les deux distinctions qui valent le plus la peine de retenir sont **faire évoluer les données ≠ faire fonctionner l’ancien code** et **posséder une permission ≠ être administrateur**.
 
+*Le billet reprend des extraits de l’entretien blanc. Le fichier source présente les 36 interventions dans leur ordre.*
+
 [Transcription intégrale en Markdown](https://github.com/mllabonte/iris-blogue/blob/main/transcriptions/transcription-entretien-iris.md)

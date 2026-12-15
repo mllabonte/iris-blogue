@@ -4,11 +4,7 @@ Simulation de préparation après la remise du jalon 2.
 
 Les 36 interventions de la simulation sont reprises dans leur ordre. Quelques coquilles ont été corrigées dans les réponses de Michel. Les intitulés des relances ont été raccourcis.
 
-## Michel
-
-J'ai remis le pdf. Donc le prof devrait corriger, puis dans les 2 semaines suivant la correction, je dois avoir mon entretien avec lui. Tu peux m'aider?
-
-## IA
+> J'ai remis le pdf. Donc le prof devrait corriger, puis dans les 2 semaines suivant la correction, je dois avoir mon entretien avec lui. Tu peux m'aider?
 
 Oui. Pour te préparer, on peut faire un entretien blanc à partir de ton projet. Tu réponds avec tes mots, puis je te dis ce qui est clair, ce qui mérite un exemple et ce que le prof pourrait te demander ensuite.
 
@@ -22,23 +18,19 @@ On peut commencer tout de suite, une question à la fois. **Imagine que je suis 
 
 Réponds comme tu le dirais à l’oral, même si c’est hésitant. On travaillera à partir de ta réponse.
 
-## Michel
-
-Décision : Ma première idée pour réduire le traitement était de compressé le fichier image. Je me disais que le navigateur allait avoir moins de travail à faire. Rapidement j'ai compris que ce point allait rendre illisible les détails en mode zoom.
-
-Ensuite, j'ai pensé à segmenter mon plan par bloc (physique). C'était une bonne idée, surtout pour la navigation. Sélectionner un bloc est logique selon l'utilisation quotidienne qu'on en fait, mais l'administration serait devenu très complexe et aurait prit beaucoup de temps. Surtout que suivant certaines rénovations, les plans changent, alors j'aurais du passé beaucoup de temps à gérer les blocs des plans. De plus, la navigation globale aurait été impacté grandement.
-
-Finalement, en discutant sur les possibilités, j'ai convenu d'utiliser un modèle de traitement plus logique que des séparations physiques, c'est-à-dire d'utiliser le niveau de zoom et ce qu'on voit à l'écran. En mode image pleine, les détails ne sont pas aussi importants alors l'image entière est chargé avec un niveau de détail, disons moyen. Ce n'est pas perceptible à l'humain. Quand on zoom sur une tuile, le rendu est calculé à ce moment et les zones aux alentours aussi pour permettre un déplacement. Le fait de charger des tuiles et non tout le plan détaillé en entier affiche un rendu rapide qui ne ralenti pas le navigateur.
-Règle : C'est explicitement issu de la réalité du travail. IRIS est né d'un besoin logiciel pour un probleèm physique. Le point de départ est toujours la prise réseau, installée physiquement à l'intérieur d'un mur dans un local. À l'autre bout complètement, nous avons un port de commutateur sur lequel la prise est connecté. J'apose une étiquette électronique, mais manuellement, puisque c'est moi qui connecté le câble physiquement. La réponse à la question est incluse dans mon epxlication.
-
-Le moment où la prise réseau est installée au mur, il y a impérativement un câble attaché. Ce câble doit avoir un embout, sinon ce n'est qu'un connecteur qui n'a aucune fonction. Cet embout est installé dans un panneau, dans une salle de télécommunication. Un ne va pas sans l'autre. À ce moment, nous avons une prise, et un connecteur dans un panneau. C'est ce qui est obligatoire.
-
-Quelques minutes après l'installation, ou quelques jours, voir quelques semaines, je vais aller sur place pour connecter un cordon de raccordement entre le connecteur du panneau et le port de commutateur. C'est à ce moment que je vais renseigner lien entre la prise, passant par la panneau et se terminant sur un port de commutateur.
-Vérification : Plusieurs repères sont disponibles sur le plan. Un plan est finalement un assemblement de locaux, qui sont balisés par des murs. Rapidement on peut constater que de manière générale, nous avons, par exemple, un plan de 107% plus grand que le plan original. Nous pouvons réduire les proportions pour revenir à 100%.
-
-Après ceci, nous sommes capable de déplacer latéralement le plan pour qu'un local à l'extrême gauche soit superposé avec son homologue, et de même à l'extrême droite. De cette façon, si tous nos murs sont placés par dessus les anciens, on peut conclure que les prises réseau seront placées elles aussi aux mêmes endroits.
-
-## IA
+> Décision : Ma première idée pour réduire le traitement était de compressé le fichier image. Je me disais que le navigateur allait avoir moins de travail à faire. Rapidement j'ai compris que ce point allait rendre illisible les détails en mode zoom.
+>
+> Ensuite, j'ai pensé à segmenter mon plan par bloc (physique). C'était une bonne idée, surtout pour la navigation. Sélectionner un bloc est logique selon l'utilisation quotidienne qu'on en fait, mais l'administration serait devenu très complexe et aurait prit beaucoup de temps. Surtout que suivant certaines rénovations, les plans changent, alors j'aurais du passé beaucoup de temps à gérer les blocs des plans. De plus, la navigation globale aurait été impacté grandement.
+>
+> Finalement, en discutant sur les possibilités, j'ai convenu d'utiliser un modèle de traitement plus logique que des séparations physiques, c'est-à-dire d'utiliser le niveau de zoom et ce qu'on voit à l'écran. En mode image pleine, les détails ne sont pas aussi importants alors l'image entière est chargé avec un niveau de détail, disons moyen. Ce n'est pas perceptible à l'humain. Quand on zoom sur une tuile, le rendu est calculé à ce moment et les zones aux alentours aussi pour permettre un déplacement. Le fait de charger des tuiles et non tout le plan détaillé en entier affiche un rendu rapide qui ne ralenti pas le navigateur.
+> Règle : C'est explicitement issu de la réalité du travail. IRIS est né d'un besoin logiciel pour un probleèm physique. Le point de départ est toujours la prise réseau, installée physiquement à l'intérieur d'un mur dans un local. À l'autre bout complètement, nous avons un port de commutateur sur lequel la prise est connecté. J'apose une étiquette électronique, mais manuellement, puisque c'est moi qui connecté le câble physiquement. La réponse à la question est incluse dans mon epxlication.
+>
+> Le moment où la prise réseau est installée au mur, il y a impérativement un câble attaché. Ce câble doit avoir un embout, sinon ce n'est qu'un connecteur qui n'a aucune fonction. Cet embout est installé dans un panneau, dans une salle de télécommunication. Un ne va pas sans l'autre. À ce moment, nous avons une prise, et un connecteur dans un panneau. C'est ce qui est obligatoire.
+>
+> Quelques minutes après l'installation, ou quelques jours, voir quelques semaines, je vais aller sur place pour connecter un cordon de raccordement entre le connecteur du panneau et le port de commutateur. C'est à ce moment que je vais renseigner lien entre la prise, passant par la panneau et se terminant sur un port de commutateur.
+> Vérification : Plusieurs repères sont disponibles sur le plan. Un plan est finalement un assemblement de locaux, qui sont balisés par des murs. Rapidement on peut constater que de manière générale, nous avons, par exemple, un plan de 107% plus grand que le plan original. Nous pouvons réduire les proportions pour revenir à 100%.
+>
+> Après ceci, nous sommes capable de déplacer latéralement le plan pour qu'un local à l'extrême gauche soit superposé avec son homologue, et de même à l'extrême droite. De cette façon, si tous nos murs sont placés par dessus les anciens, on peut conclure que les prises réseau seront placées elles aussi aux mêmes endroits.
 
 Tu as le bon fil conducteur pour l’entretien : tu pars d’un problème observé, tu expliques tes choix et tu les relies au travail sur le terrain. Je préciserais trois points pour que tes réponses tiennent si le prof te relance.
 
@@ -68,13 +60,9 @@ Pour répondre à la question du prof, termine par **ce que tu as réellement v�
 
 **Relance d’entretien** : « Tu dis que le repère 005 garde sa position quand tu changes le fond. Qu’est-ce qu’IRIS enregistre exactement pour cette position, et qu’est-ce qui se passerait si le nouveau plan était rogné ou mal aligné ? »
 
-## Michel
-
-IRIS enregistre un chiffre décimal entre 0 et 1 comme position sur le plan. De cette façon, la position est relative à la grosseur du plan.
-
-Si le plan est mal aligné, une prise qui serait identifiée dans un local, comme A102-005 se retrouverait probablement de l'autre côté du mur, dans le A103 par exemple. Ce serait très long à corriger et l’information pourrait se perdre.
-
-## IA
+> IRIS enregistre un chiffre décimal entre 0 et 1 comme position sur le plan. De cette façon, la position est relative à la grosseur du plan.
+>
+> Si le plan est mal aligné, une prise qui serait identifiée dans un local, comme A102-005 se retrouverait probablement de l'autre côté du mur, dans le A103 par exemple. Ce serait très long à corriger et l’information pourrait se perdre.
 
 Oui, tu as compris le risque. Je préciserais **deux coordonnées** et **ce qui se décale réellement**. IRIS garde les mêmes valeurs en base. Si le fond est mal aligné, c’est le dessin des murs qui se décale sous le repère. La fiche peut donc encore indiquer `A102-005` alors que le repère semble tomber dans A103.
 
@@ -86,11 +74,7 @@ Ton exemple du mur est très bon. Dis **« on risque de mal localiser la prise �
 
 **Autre relance possible** : « Un technicien débranche le cordon de brassage d’une prise, mais laisse la prise murale et son câble permanent en place. Qu’est-ce que tu modifies dans IRIS ? »
 
-## Michel
-
-Je modifie la prise pour retirer le port du commutateur et le commutateur puisque les deux vont de pair. L'historique conservera l'ancien brassage, mais en consultation nous allons toujours voir la prise et son panneau, sans brassage à un commutateur
-
-## IA
+> Je modifie la prise pour retirer le port du commutateur et le commutateur puisque les deux vont de pair. L'historique conservera l'ancien brassage, mais en consultation nous allons toujours voir la prise et son panneau, sans brassage à un commutateur
 
 Oui, ta réponse est juste. Le mot précis est **débrasser la prise**. La prise reste en service si elle l’était déjà, et son câble permanent reste associé au panneau. Tu effaces **la pile et l’adresse du port**, puis IRIS conserve l’ancien brassage dans l’historique du raccordement.
 
@@ -98,17 +82,13 @@ Tu peux ajouter une conséquence concrète à l’oral : **le port du commutat
 
 **Relance** : « Si quelqu’un soumet un commutateur sans adresse de port, quelle protection empêche l’enregistrement ? Et qu’est-ce qui empêche d’affecter deux prises actives au même port ? »
 
-## Michel
-
-Toutes les validations sont effectués avant l'écriture dans la base de données SQLite. Django émet des restrictions (contraintes) strictes et l'enregistrement ne peut se faire si une règle n'est pas respectée.
-
-Dans le cas précis, si le commutateur est renseigné sans adresse de port, l'enregistrement est refusé par Django puisque la contrainte indique que les deux doivent êtres vides ensemble, ou renseigné ensemble.
-
-C'est le même principe pour l'assignation d'une seconde prise au même commutateur et au même adressage de port. Django bloque l'enregistrement parce que l'adresse ne doit pas être déjà affectée.
-
-Une prise retirée par contre, conserve historiquement le commutateur et le port, mais le rend disponible à l'affectation
-
-## IA
+> Toutes les validations sont effectués avant l'écriture dans la base de données SQLite. Django émet des restrictions (contraintes) strictes et l'enregistrement ne peut se faire si une règle n'est pas respectée.
+>
+> Dans le cas précis, si le commutateur est renseigné sans adresse de port, l'enregistrement est refusé par Django puisque la contrainte indique que les deux doivent êtres vides ensemble, ou renseigné ensemble.
+>
+> C'est le même principe pour l'assignation d'une seconde prise au même commutateur et au même adressage de port. Django bloque l'enregistrement parce que l'adresse ne doit pas être déjà affectée.
+>
+> Une prise retirée par contre, conserve historiquement le commutateur et le port, mais le rend disponible à l'affectation
 
 Tu as bien expliqué les deux règles et le cas de la prise retirée. La nuance importante pour l’entretien : **Django valide la saisie avant l’enregistrement, et SQLite applique ses propres contraintes au moment de l’écriture.** Si une écriture contourne le formulaire, ces contraintes s’appliquent quand même.
 
@@ -118,11 +98,7 @@ Tu pourrais répondre ainsi :
 
 **Relance** : « SQLite vérifie que la pile et le port sont renseignés ensemble. Est-ce que cette contrainte suffit pour garantir que `3/2/34` correspond à un vrai port dans la pile choisie ? »
 
-## Michel
-
-Pour ma compréhension, tu as recréé les mêmes contraintes dans Django que dans SQLite ou c'est un mécanisme qui existe entre les deux? À la saisie la validation est faite sur le navigateur et au moment de l'enregistrement elle est revalider dans SQLite?
-
-## IA
+> Pour ma compréhension, tu as recréé les mêmes contraintes dans Django que dans SQLite ou c'est un mécanisme qui existe entre les deux? À la saisie la validation est faite sur le navigateur et au moment de l'enregistrement elle est revalider dans SQLite?
 
 Il y a **trois niveaux de validation** dans IRIS. Pour les règles communes à Django et SQLite, on les déclare **une seule fois** dans le modèle Django. Les migrations les traduisent en contraintes dans SQLite.
 
@@ -132,11 +108,7 @@ Il y a **trois niveaux de validation** dans IRIS. Pour les règles communes à D
 
 La différence se voit avec `3/2/34` : **SQLite peut vérifier que l’adresse est présente et que le couple est unique. Django vérifie qu’elle désigne vraiment un port de l’équipement choisi.** SQLite ne rejoue donc pas toutes les validations du formulaire.
 
-## Michel
-
-au navigateur, à la saisie de 3/2/24, qui n'existe pas, il m’avertit que cette adresse est hors limite des commutateurs configurés. Si cette validation ne fonctionne pas, la prochaine étape est que Django valide que l'entrée 3/2/24 existe, même si le navigateur aurait dû l’intercepter avant. c'est ça? Techniquement on aurait pas besoin des autres validations?
-
-## IA
+> au navigateur, à la saisie de 3/2/24, qui n'existe pas, il m’avertit que cette adresse est hors limite des commutateurs configurés. Si cette validation ne fonctionne pas, la prochaine étape est que Django valide que l'entrée 3/2/24 existe, même si le navigateur aurait dû l’intercepter avant. c'est ça? Techniquement on aurait pas besoin des autres validations?
 
 Oui. Si le navigateur laisse passer `3/2/24`, **Django vérifie quand même** que le membre `3` existe dans la pile et que son modèle possède un port `24` sur le module `2`. Si ce module n’a que deux ports, Django refuse l’enregistrement.
 
@@ -144,11 +116,7 @@ Oui. Si le navigateur laisse passer `3/2/24`, **Django vérifie quand même** qu
 
 **Les contraintes SQLite restent nécessaires pour les règles qu’elles protègent.** Imagine deux personnes qui essaient d’attribuer le même port libre au même moment. Les deux formulaires peuvent voir le port comme libre avant l’écriture. SQLite accepte la première affectation et refuse la seconde grâce à la contrainte d’unicité.
 
-## Michel
-
-parfait. On se rapproche plus de la schématisation que de l'expérience IRIS comme moi je le ferais, et je crois que c'est là-dessus que le prof peut me questionner, sur l'architecture et moins sur l'utilisation. Tu as d'autres questions que selon toi, le prof pourrait me poser?
-
-## IA
+> parfait. On se rapproche plus de la schématisation que de l'expérience IRIS comme moi je le ferais, et je crois que c'est là-dessus que le prof peut me questionner, sur l'architecture et moins sur l'utilisation. Tu as d'autres questions que selon toi, le prof pourrait me poser?
 
 Oui. Je m’attendrais surtout à des questions qui partent de ton schéma et te demandent de **justifier une relation, une contrainte ou une séparation**. Tu peux partir d’un exemple de terrain, puis expliquer comment tu l’as représenté dans IRIS.
 
@@ -172,15 +140,11 @@ Oui. Je m’attendrais surtout à des questions qui partent de ton schéma et te
 
 Pour la prochaine simulation, je commencerais par la **question 1**. Imagine que le prof pointe le diagramme et te dit : **« Pourquoi avoir trois concepts — la pile, le membre et le montage ? Qu’est-ce qui deviendrait difficile si vous mettiez tout dans une seule table ? »**
 
-## Michel
-
-1. La pile est une unité logique qui regroupe des commutateurs physiques. Le montage est la représentation des commutateur physique dans un râtelier.
-
-La raison pour laquelle le montage est séparé est simplement pour éviter d'aller interrogé tous les commutateurs et valider leur position pour s'assurer qu'il n'y a pas de doublon à l'endroit que j'indique, leur d'une demande de montage.
-
-Un commutateur qui changerait de râtelier, dans la même salle, puisque la pile est associé à une salle, validerait simplement si cet espace dans le nouveau râtelier est libre, dans la table de montage. Les connecteurs de panneaux de l'ancien râtelier vers les ports de ce commutateur déplacé restent identique. Physiquement les câbles restent attachés au commutateur, qui est juste plus loin.
-
-## IA
+> 1. La pile est une unité logique qui regroupe des commutateurs physiques. Le montage est la représentation des commutateur physique dans un râtelier.
+>
+> La raison pour laquelle le montage est séparé est simplement pour éviter d'aller interrogé tous les commutateurs et valider leur position pour s'assurer qu'il n'y a pas de doublon à l'endroit que j'indique, leur d'une demande de montage.
+>
+> Un commutateur qui changerait de râtelier, dans la même salle, puisque la pile est associé à une salle, validerait simplement si cet espace dans le nouveau râtelier est libre, dans la table de montage. Les connecteurs de panneaux de l'ancien râtelier vers les ports de ce commutateur déplacé restent identique. Physiquement les câbles restent attachés au commutateur, qui est juste plus loin.
 
 Tu distingues bien **la pile logique**, **le commutateur physique** et **sa place dans le râtelier**. Pour l’entretien, précise que la table des montages contient **aussi les panneaux**. C’est ce qui rend la séparation utile : quand tu déplaces un commutateur, IRIS vérifie dans une seule table si les unités sont libres, quel que soit le type d’équipement qui les occupe.
 
@@ -192,11 +156,7 @@ Cette dernière précision remplace **« les câbles restent attachés »**. Sur
 
 **Relance** : « Un panneau de 2 U occupe U42 et U41. Vous tentez de monter un commutateur à U41. Pourquoi vérifier seulement si deux équipements commencent à la même unité laisserait-il passer ce conflit ? »
 
-## Michel
-
-Il faut valider l'emplacement de départ et y ajouter l'espace occupé. Justement, un panneau de 2U est identifié avec son départ à U42, mais il occupe aussi U41, donc si on le figure physiquement, je ne pourrais pas installer un autre équipement au U41
-
-## IA
+> Il faut valider l'emplacement de départ et y ajouter l'espace occupé. Justement, un panneau de 2U est identifié avec son départ à U42, mais il occupe aussi U41, donc si on le figure physiquement, je ne pourrais pas installer un autre équipement au U41
 
 Oui. Ta réponse explique bien le conflit physique. Pour la rendre plus précise, dis **« unité supérieure »** plutôt que « départ », puisque les unités descendent à partir de U42.
 
@@ -204,21 +164,13 @@ Oui. Ta réponse explique bien le conflit physique. Pour la rendre plus précise
 
 **Relance** : « Si on déplace ce panneau de U42 à U41, il passe de U42–U41 à U41–U40. Comment faire pour que la validation accepte ce déplacement quand U40 est libre, même si U41 est déjà occupée par le panneau lui-même ? »
 
-## Michel
-
-Il inclut comme libre la position actuelle de l'équipement. Dans le fond, il exclut sa propre position
-
-## IA
+> Il inclut comme libre la position actuelle de l'équipement. Dans le fond, il exclut sa propre position
 
 Exact. Pour être précis à l’oral, dis **« j’exclus le montage actuel de cet équipement de la comparaison »**. Tu compares les unités de destination avec les montages des autres équipements. Dans ton exemple, le panneau peut réutiliser **U41**, qu’il occupe déjà, et le déplacement est accepté si **U40** est libre.
 
 **Relance sur le schéma** : « Si la pile et l’adresse `3/1/17` suffisent pour identifier le port de commutateur, pourquoi la fiche de prise conserve-t-elle aussi le panneau et sa position ? »
 
-## Michel
-
-la prise et la position dans le panneau sont les terminaisons du même câble et elles sont obligatoires. Ce n'est pas littéralement la prise (le connecteur au mur) qui est brassé sur un port de commutateur, mais bien le connecteur du panneau, puisque le brassage est facultatif
-
-## IA
+> la prise et la position dans le panneau sont les terminaisons du même câble et elles sont obligatoires. Ce n'est pas littéralement la prise (le connecteur au mur) qui est brassé sur un port de commutateur, mais bien le connecteur du panneau, puisque le brassage est facultatif
 
 Oui. Tu as identifié les deux liens que le schéma doit représenter : **le câble permanent** entre la prise murale et le panneau, puis **le cordon de brassage** entre le panneau et le commutateur.
 
@@ -228,13 +180,9 @@ Pour répondre complètement au « pourquoi », termine par ce que l’adresse `
 
 **Relance** : « Deux prises peuvent porter l’étiquette `A102-005`. Pourquoi avoir donné à chaque prise un identifiant interne, et quelle règle empêche quand même de réserver deux fois le même port de panneau ? »
 
-## Michel
-
-L'identifiant interne est justement pour éviter de confondre deux éléments portant le même nom. L'étiquette n'est que du texte au final.
-
-Avec deux prises portant la même étiquette, les terminaisons arrivent à des endroits différents dans le panneaux puisqu'il s'agit de deux câbles distincts. La règle est celle de l'écriture dans la base de données, une prise ne peut posséder la même adresse de panneau qu'une autre prise. C'est physiquement impossible alors c'est aussi électroniquement impossible
-
-## IA
+> L'identifiant interne est justement pour éviter de confondre deux éléments portant le même nom. L'étiquette n'est que du texte au final.
+>
+> Avec deux prises portant la même étiquette, les terminaisons arrivent à des endroits différents dans le panneaux puisqu'il s'agit de deux câbles distincts. La règle est celle de l'écriture dans la base de données, une prise ne peut posséder la même adresse de panneau qu'une autre prise. C'est physiquement impossible alors c'est aussi électroniquement impossible
 
 Oui. Tu as distingué **l’identité de la fiche** et **l’emplacement physique du câble**. Deux précisions rendraient ta réponse plus solide :
 
@@ -245,11 +193,7 @@ Oui. Tu as distingué **l’identité de la fiche** et **l’emplacement physiqu
 
 **Relance** : « Pourquoi conserver l’ancien panneau et sa position quand on retire une prise, alors qu’on veut précisément rendre cette position disponible ? »
 
-## Michel
-
-À des fins d'historique. D'autres éléments font référence à cette prise et les supprimer serait complexe et risquerait de briser des liens et de rendre les données non intègres. On veut aussi conserver une vision puisque la prise a existé, elle a été à cet emplacement avant.
-
-## IA
+> À des fins d'historique. D'autres éléments font référence à cette prise et les supprimer serait complexe et risquerait de briser des liens et de rendre les données non intègres. On veut aussi conserver une vision puisque la prise a existé, elle a été à cet emplacement avant.
 
 Oui, **la traçabilité** est la bonne raison. Pour répondre entièrement, précise **comment la position redevient disponible alors que l’ancien raccordement reste enregistré**. C’est le statut **Retirée** qui fait la différence : la contrainte d’unicité s’applique seulement aux prises actives.
 
@@ -259,11 +203,7 @@ Ton point sur les liens est pertinent si tu cites un exemple concret, comme **l�
 
 **Relance** : « Dans quel cas choisirais-tu la suppression définitive plutôt que le retrait ? »
 
-## Michel
-
-Une entrée créée par erreur. Plusieurs raisons possibles, par exemple, une erreur sur un papier lors de la saisie, un décalage involontaire lors de la lecture
-
-## IA
+> Une entrée créée par erreur. Plusieurs raisons possibles, par exemple, une erreur sur un papier lors de la saisie, un décalage involontaire lors de la lecture
 
 Oui, **une fiche créée par erreur** est le bon cas. Nuance tes exemples : si le décalage de lecture a seulement donné le mauvais numéro à une fiche qui représente une vraie prise, tu **corriges la fiche**. S’il t’a fait créer une deuxième fiche pour cette même prise, tu peux **supprimer le doublon**.
 
@@ -271,19 +211,11 @@ Oui, **une fiche créée par erreur** est le bon cas. Nuance tes exemples : si
 
 > « Je corrige une fiche si elle décrit une vraie prise avec une donnée erronée. Je retire la prise si elle a réellement existé et qu’elle a été mise hors service. Je réserve la suppression définitive aux fiches créées par erreur, par exemple un doublon de saisie. »
 
-## Michel
-
-Parfait
-
-## IA
+> Parfait
 
 Tu as une bonne façon de répondre à l’oral : **pars du cas concret, nomme la règle dans le schéma, puis explique ce qu’elle garantit**. C’est ce que tu viens de faire avec le câble permanent, les montages et l’historique des prises. Garde ce fil pendant l’entretien.
 
-## Michel
-
-Est-ce que tu crois qu'on a fait le tour de ce que le prof demanderait?
-
-## IA
+> Est-ce que tu crois qu'on a fait le tour de ce que le prof demanderait?
 
 Tu as fait le tour de l’essentiel du jalon 2. Tu sais expliquer le choix des tuiles et ses alternatives, les relations entre les tables, la validation à trois niveaux et la différence entre débrasser, retirer et supprimer une prise. Et tu arrives à justifier ces choix avec des exemples de ton travail.
 
@@ -295,15 +227,11 @@ Je ferais encore **un court tour sur trois questions** qu’on a abordées sans 
 
 Le meilleur dernier exercice serait d’ouvrir ton **schéma commenté** et de suivre une prise du plan jusqu’au commutateur en deux minutes. C’est un bon moyen de vérifier que tu peux te repérer dans le document pendant l’entretien.
 
-## Michel
-
-1. Dans les premières ébauches, l'étiquette d'une prise regroupait le local et le numéro de la prise. Pour gérer plus adéquatement les données, le local et le numéro a été séparé. Pour qu'une ancienne version de données foncitonnent avec la nouvelle architecture, il faut modifier la table et les données. Les fichiers de migrations assure la rétrocompatibilité et l'évolution.
-2. Django valide que l'opération est autorisée par le rôle de l'utilisateur. Une classe se fait attribuée un rôle d'administration. Si le compte ne possède pas ce rôle, l'enregistrement est refusé.
-3. Au départ, en chargeant l'image en entier, le navigateur ralentissait énormément parce que le plan faisait plus de 16mo. En chargeant par tuiles, le chargement initial est plus rapide et le déplacement ce fait rapidement puisque ce n'est pas toutes les tuiles qui sont chargées d'un coup.
-
-Une prise, possèdent un id de plan, un id de panneau, une position sur ce panneau, un id de commutateur facultatif et un port de commutateur, fonctionnant de pair avec l'id du commutateur. Ceci décrit les trois autres tables, celle des plans, celle des panneaux et celle des commutateurs
-
-## IA
+> 1. Dans les premières ébauches, l'étiquette d'une prise regroupait le local et le numéro de la prise. Pour gérer plus adéquatement les données, le local et le numéro a été séparé. Pour qu'une ancienne version de données foncitonnent avec la nouvelle architecture, il faut modifier la table et les données. Les fichiers de migrations assure la rétrocompatibilité et l'évolution.
+> 2. Django valide que l'opération est autorisée par le rôle de l'utilisateur. Une classe se fait attribuée un rôle d'administration. Si le compte ne possède pas ce rôle, l'enregistrement est refusé.
+> 3. Au départ, en chargeant l'image en entier, le navigateur ralentissait énormément parce que le plan faisait plus de 16mo. En chargeant par tuiles, le chargement initial est plus rapide et le déplacement ce fait rapidement puisque ce n'est pas toutes les tuiles qui sont chargées d'un coup.
+>
+> Une prise, possèdent un id de plan, un id de panneau, une position sur ce panneau, un id de commutateur facultatif et un port de commutateur, fonctionnant de pair avec l'id du commutateur. Ceci décrit les trois autres tables, celle des plans, celle des panneaux et celle des commutateurs
 
 Oui, tu es prêt sur ces points. Je peaufinerais quatre formulations pour l’entretien.
 
