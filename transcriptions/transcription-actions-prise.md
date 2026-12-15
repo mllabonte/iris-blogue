@@ -9,7 +9,7 @@ Je garderais **« Ajouter une prise » visible** pour les personnes autorisées,
 3. **Cliquer au nouvel endroit.** L’ancien repère reste visible et un carré en pointillés montre l’emplacement proposé. Tu peux cliquer ailleurs pour ajuster le choix.
 4. **Cliquer sur « Enregistrer le déplacement » ou « Annuler ».** À l’enregistrement, Django valide les coordonnées et met à jour la prise existante. Après rechargement, tu retrouves la même prise au nouvel endroit, avec sa fiche et son raccordement. [Issue #6](https://github.com/mllabonte/iris/issues/6)
 
-Ce parcours reprend le geste que tu connais déjà avec **Ajouter une prise** : cliquer sur le plan, voir un repère provisoire, puis confirmer. La différence visible, c’est qu’en déplacement tu vois **d’où la prise part et où elle va**. [Placement actuel](C:/Users/mlabonte/iris/static/iris/placement.js)
+Ce parcours reprend le geste que tu connais déjà avec **Ajouter une prise** : cliquer sur le plan, voir un repère provisoire, puis confirmer. La différence visible, c’est qu’en déplacement tu vois **d’où la prise part et où elle va**. [Placement actuel](https://github.com/mllabonte/iris/blob/v0.3.0/static/iris/placement.js)
 
 ### Où mettre les actions ?
 
@@ -19,7 +19,7 @@ Ce parcours reprend le geste que tu connais déjà avec **Ajouter une prise** 
 
 ### Préparer les rôles sans redessiner la page
 
-Le plan et la fiche gardent la même disposition. **Chaque commande dépend d’un droit précis**, par exemple *ajouter une prise*, *déplacer une prise* ou *modifier le brassage au commutateur*. Si un futur gestionnaire peut déplacer une prise, sa fiche affiche **Déplacer** au même endroit que celle de l’administrateur. Django vérifie ce droit au moment d’enregistrer. Le raccordement au commutateur garde sa permission distincte. [ADR proposé sur la présentation et les permissions](C:/Users/mlabonte/iris/docs/adr/001-presentation-commune-et-permissions.md)
+Le plan et la fiche gardent la même disposition. **Chaque commande dépend d’un droit précis**, par exemple *ajouter une prise*, *déplacer une prise* ou *modifier le brassage au commutateur*. Si un futur gestionnaire peut déplacer une prise, sa fiche affiche **Déplacer** au même endroit que celle de l’administrateur. Django vérifie ce droit au moment d’enregistrer. Le raccordement au commutateur garde sa permission distincte. [ADR proposé sur la présentation et les permissions](https://github.com/mllabonte/iris/blob/v0.3.0/docs/adr/001-presentation-commune-et-permissions.md)
 
 Pour le premier essai, je prendrais **le bouton dans la fiche et le déplacement sur le plan affiché**. Il y a une distinction métier à valider avant de coder : est-ce que **Déplacer** sert d’abord à corriger le repère dans le même local, ou veux-tu aussi couvrir le déménagement vers un autre local dès cette issue ? Ce deuxième cas peut changer l’étiquette de la prise, puisque le local en fait partie.
 
