@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 298" role="img" aria-labelledby="titre">
+<title id="titre">Le port restant est reclassé selon le brassage enregistré et les prises disponibles</title>
+<defs><marker id="fleche" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#52617b"/></marker></defs>
+<rect width="720" height="298" rx="16" fill="#f4f7fb"/>
+<path d="M360 80 V107" fill="none" stroke="#52617b" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M360 165 V188 H183 V212" fill="none" stroke="#52617b" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M360 165 V188 H537 V212" fill="none" stroke="#52617b" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="145" y="18" width="430" height="62" rx="11" fill="#e9f3ff" stroke="#667b9d" stroke-width="1.5"/>
+<text x="360" y="55" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#17243a"><tspan x="360" dy="0" font-weight="650">D113-001 est confirmée sur 1/1/1</tspan></text>
+<rect x="166" y="108" width="388" height="57" rx="11" fill="#fff" stroke="#667b9d" stroke-width="1.5"/>
+<text x="360" y="142.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#17243a"><tspan x="360" dy="0" font-weight="650">IRIS réexamine le port 1/1/10</tspan></text>
+<rect x="18" y="213" width="330" height="65" rx="11" fill="#fff3e5" stroke="#667b9d" stroke-width="1.5"/>
+<text x="183" y="239.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#17243a"><tspan x="183" dy="0" font-weight="650">Autre prise possible ou port occupé</tspan><tspan x="183" dy="24">L’écart reste à traiter</tspan></text>
+<rect x="372" y="213" width="330" height="65" rx="11" fill="#e9f3ff" stroke="#667b9d" stroke-width="1.5"/>
+<text x="537" y="239.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#17243a"><tspan x="537" dy="0" font-weight="650">Port libre et aucune prise disponible</tspan><tspan x="537" dy="24">Le port reste à identifier</tspan></text>
+</svg>

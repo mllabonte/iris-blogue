@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" role="img" aria-labelledby="titre">
+<title id="titre">La deuxième décision change le port de D113-001 et laisse le premier écart résolu</title>
+<defs><marker id="fleche" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#52617b"/></marker></defs>
+<rect width="720" height="322" rx="16" fill="#f4f7fb"/>
+<rect x="62" y="22" width="596" height="104" rx="11" fill="#edf6ff" stroke="#5373a6" stroke-width="1.5"/>
+<text x="360" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#17243a"><tspan x="360" dy="0" font-weight="650">Première résolution</tspan><tspan x="360" dy="26">D113-001 → 1/1/1</tspan><tspan x="360" dy="26">Écart 1/1/1 résolu · Écart 1/1/10 à traiter</tspan></text>
+<path d="M360 126 V171" fill="none" stroke="#52617b" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="62" y="172" width="596" height="128" rx="11" fill="#fff3e5" stroke="#c47d34" stroke-width="1.5"/>
+<text x="360" y="203" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#17243a"><tspan x="360" dy="0" font-weight="650">Deuxième résolution</tspan><tspan x="360" dy="26">D113-001 → 1/1/10</tspan><tspan x="360" dy="26">Écart 1/1/1 toujours résolu · Écart 1/1/10 résolu</tspan><tspan x="360" dy="26">Le brassage courant pointe seulement vers 1/1/10.</tspan></text>
+</svg>

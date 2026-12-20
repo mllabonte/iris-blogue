@@ -93,6 +93,20 @@ time { display: inline-block; color: var(--muted); font-size: .9rem; }
 .prose blockquote > :last-child { margin-block-end: 0; }
 .prose img { max-width: 100%; height: auto; }
 .prose pre { overflow: auto; padding: 1rem; background: var(--code-surface); }
+.prose table { width: 100%; border-collapse: collapse; margin-block: 1.25rem; }
+.prose th,
+.prose td {
+  border: 1px solid #a8b8cc;
+  padding: .6rem .75rem;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.prose thead { background: var(--code-surface); }
+.prose tbody tr:nth-child(even) { background: #edf2f8; }
+.prose .lexique-brassage :is(th, td):first-child { min-width: 8rem; overflow-wrap: normal; }
+.prose .code-brassage { margin-block: 1rem; border: 1px solid var(--line); border-radius: .4rem; padding: .65rem .85rem; }
+.prose .code-brassage summary { cursor: pointer; font-weight: 650; }
 .footer { border-top: 1px solid var(--line); padding-block: 1.4rem; color: var(--muted); font-size: .9rem; }
 @media (max-width: 48rem) {
   .hero { grid-template-columns: 1fr; }
