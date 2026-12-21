@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 335" role="img" aria-labelledby="titre">
+<title id="titre">La branche de l’issue 53 est créée depuis 7e95cc7 et livre 4f41318. Après la fusion, main pointe vers 105d857 et le tag v0.3.0 reste sur 7e95cc7.</title>
+<defs><marker id="fleche" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#526681"/></marker></defs>
+<rect width="720" height="335" rx="16" fill="#f4f7fb"/>
+<path d="M125 97 V172" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M354 97 V172" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M604 97 V172" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M268 206 H209" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M526 206 H441" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M604 240 V277 H125 V241" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="42" y="53" width="166" height="44" rx="10" fill="#fff3de" stroke="#a16b2f" stroke-width="1.5"/>
+<text x="125" y="81" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">v0.3.0</text>
+<rect x="266" y="53" width="176" height="44" rx="10" fill="#e7f0fe" stroke="#4f73ac" stroke-width="1.5"/>
+<text x="354" y="81" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">Branche issue 53</text>
+<rect x="529" y="53" width="150" height="44" rx="10" fill="#e7f0fe" stroke="#4f73ac" stroke-width="1.5"/>
+<text x="604" y="81" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">main</text>
+<rect x="42" y="173" width="166" height="67" rx="10" fill="#fff" stroke="#566681" stroke-width="1.5"/>
+<text x="125" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">7e95cc7</text>
+<text x="125" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">Point de départ</text>
+<rect x="268" y="173" width="172" height="67" rx="10" fill="#fff" stroke="#566681" stroke-width="1.5"/>
+<text x="354" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">4f41318</text>
+<text x="354" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">Changement livré</text>
+<rect x="526" y="173" width="156" height="67" rx="10" fill="#fff" stroke="#566681" stroke-width="1.5"/>
+<text x="604" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">105d857</text>
+<text x="604" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">Fusion de la PR</text>
+<text x="238" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">parent</text>
+<text x="483" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">parent</text>
+<text x="366" y="306" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">La fusion conserve aussi le point de départ comme parent.</text>
+</svg>

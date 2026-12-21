@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 283" role="img" aria-labelledby="titre">
+<title id="titre">Le dépôt possède 7e95cc7 grâce au tag de remise. L’archive conserve la référence iris-v1 vers ece0579, dont le parent est 7e95cc7.</title>
+<defs><marker id="fleche" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#526681"/></marker></defs>
+<rect width="720" height="283" rx="16" fill="#f4f7fb"/>
+<path d="M183 116 V165" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M536 116 V165" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M395 197 H326" fill="none" stroke="#526681" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#fleche)"/>
+<rect x="42" y="56" width="283" height="60" rx="10" fill="#fff3de" stroke="#a16b2f" stroke-width="1.5"/>
+<text x="183.5" y="81" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">Dépôt</text>
+<text x="183.5" y="103" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">v0.3.0</text>
+<rect x="395" y="56" width="283" height="60" rx="10" fill="#e8f5ed" stroke="#4b806c" stroke-width="1.5"/>
+<text x="536.5" y="81" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">Archive .bundle</text>
+<text x="536.5" y="103" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">Référence enregistrée : iris-v1</text>
+<rect x="42" y="166" width="283" height="65" rx="10" fill="#fff" stroke="#566681" stroke-width="1.5"/>
+<text x="183.5" y="191" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">7e95cc7</text>
+<text x="183.5" y="213" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">Commit de base déjà présent</text>
+<rect x="395" y="166" width="283" height="65" rx="10" fill="#fff" stroke="#566681" stroke-width="1.5"/>
+<text x="536.5" y="191" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">ece0579</text>
+<text x="536.5" y="213" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">Commit des notes à conserver</text>
+<text x="360" y="254" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">git bundle verify vérifie que le dépôt possède le commit de base requis.</text>
+</svg>

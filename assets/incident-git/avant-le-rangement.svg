@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 289" role="img" aria-labelledby="titre">
+<title id="titre">Avant le rangement, main et le tag v0.3.0 pointent vers 7e95cc7. HEAD indique la branche iris-v1, qui pointe vers son commit supplémentaire ece0579.</title>
+<defs><marker id="fleche" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#526681"/></marker></defs>
+<rect width="720" height="289" rx="16" fill="#f4f7fb"/>
+<path d="M111 123 V157 H153 V184" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M278 123 V157 H231 V184" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M570 64 V90" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M570 133 V184" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<path d="M459 218 H323" fill="none" stroke="#526681" stroke-width="2" marker-end="url(#fleche)"/>
+<rect x="44" y="78" width="134" height="45" rx="10" fill="#e7f0fe" stroke="#4f73ac" stroke-width="1.5"/>
+<text x="111" y="107" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">main</text>
+<rect x="211" y="78" width="134" height="45" rx="10" fill="#fff3de" stroke="#a16b2f" stroke-width="1.5"/>
+<text x="278" y="107" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">v0.3.0</text>
+<rect x="466" y="22" width="208" height="42" rx="10" fill="#e7f0fe" stroke="#4f73ac" stroke-width="1.5"/>
+<text x="570" y="49" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">HEAD</text>
+<rect x="466" y="91" width="208" height="42" rx="10" fill="#e7f0fe" stroke="#4f73ac" stroke-width="1.5"/>
+<text x="570" y="118" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">iris-v1</text>
+<rect x="57" y="185" width="265" height="64" rx="10" fill="#fff" stroke="#566681" stroke-width="1.5"/>
+<text x="189.5" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">7e95cc7</text>
+<text x="189.5" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">Schéma de la remise</text>
+<rect x="459" y="185" width="223" height="64" rx="10" fill="#fff" stroke="#566681" stroke-width="1.5"/>
+<text x="570.5" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#172943">ece0579</text>
+<text x="570.5" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">Notes de conception</text>
+<text x="390" y="208" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">parent</text>
+<text x="190" y="273" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">État remis</text>
+<text x="570" y="273" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3d5068">Un commit de plus</text>
+</svg>
