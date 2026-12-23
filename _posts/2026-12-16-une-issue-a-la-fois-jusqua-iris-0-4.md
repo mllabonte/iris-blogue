@@ -40,4 +40,6 @@ Je vais déplacer le sélecteur dans l’en-tête, entre « Plan de repérage »
 
 Dans le premier essai de #12, le sélecteur fonctionnait, mais utilisait une rangée au-dessus du plan. J’ai pu demander une retouche dans la même issue et essayer le menu compact avant de donner le feu vert. L’autre détail que je retiens est la branche de #67, restée ouverte après la fusion. À partir de #68, sa suppression a fait partie de l’étape de fermeture.
 
+Dans mon bilan du jalon 3, je reviens sur ce qui m’a amené à adopter une branche et une PR par issue, puis à regrouper les changements validés dans une seule version. [Faire avancer IRIS par étapes]({{ '/articles/faire-avancer-iris-par-etapes/' | relative_url }})
+
 *Les passages omis dans le billet sont signalés par « […] ». Le fichier s’arrête à la demande de publier la 0.4.* [Transcription source en Markdown](https://github.com/mllabonte/iris-blogue/blob/main/transcriptions/transcription-iris-v0-4.md)
