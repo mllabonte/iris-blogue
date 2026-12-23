@@ -69,7 +69,7 @@ Pour une prochaine version, je commencerais par remettre les issues en ordre. C�
 
 ### Reprendre les issues une par une
 
-Je pensais au départ que j’avais seulement quelques jalons à corriger. Finalement, j’ai pratiquement recommencé la planification depuis le début. Au moment de faire le ménage, j’avais **59 issues dans le tableau, dont 21 terminées**. Si je m’étais limité aux issues ouvertes, j’aurais eu de la difficulté à déterminer ce qui restait réellement à faire.
+Je pensais au départ que j’avais seulement quelques jalons à corriger. Finalement, j’ai pratiquement recommencé la planification depuis le début. Au moment de faire le ménage, j’avais **59 issues dans le tableau, dont 21 terminées**. Si je m’étais limité aux issues ouvertes, j’aurais eu de la difficulté à déterminer ce qui restait réellement à faire. [Tableau GitHub Projects d’IRIS](https://github.com/users/mllabonte/projects/1)
 
 J’ai repris le tableau en plusieurs passes.
 
@@ -78,6 +78,8 @@ J’ai repris le tableau en plusieurs passes.
 3. **Revoir les regroupements.** J’avais classé les ajouts selon qu’ils étaient requis, souhaités ou à faire plus tard. Ça m’aidait peu à choisir les changements qui allaient ensemble. Même en les regroupant par sujet, j’ai dû m’y reprendre. Retirer une prise, repérer deux étiquettes identiques et consulter l’historique d’une prise étaient dans le même groupe. Je pouvais pourtant livrer chacun de ces résultats séparément.
 4. **Établir l’ordre de réalisation.** Pour chaque groupe, je me suis demandé ce qui devait déjà fonctionner pour que je puisse essayer la suite. J’ai aussi relevé les règles qu’il me restait à préciser avant de programmer.
 5. **Revoir les versions prévues.** J’ai conservé les jalons des livraisons passées et retiré ceux que j’avais attribués d’avance aux issues ouvertes. Je peux maintenant préparer une issue sans avoir à deviner si elle sortira dans la 0.4, la 0.5 ou la 1.0.
+
+Cette reprise du tableau m’a permis de mettre en pratique la nouvelle méthode. Je pouvais choisir une issue dont le résultat était clair, ouvrir sa branche, vérifier le résultat, puis retrouver son état dans Projects. Quand venait le temps de publier, le jalon me donnait la liste des changements que j’avais validés.
 
 ### Dans quel ordre est-ce que je m’y prendrais ?
 
@@ -101,6 +103,8 @@ L’entretien blanc m’a donné une autre façon de revenir sur le projet. J’
 
 Le suivi du brassage m’a donné un exemple de ce qui peut arriver quand une décision écrite en base change les choix encore possibles à l’écran. J’ai repris les scénarios de doublons à partir des relevés, des écarts et du brassage enregistré. [Le même numéro sur deux ports]({{ '/articles/le-meme-numero-sur-deux-ports/' | relative_url }})
 
-J’ai aussi documenté deux décisions prises pendant le développement. La première concerne le déploiement initial et la seconde fixe la manière de rapprocher un import et un brassage déjà saisi. [ADR 005 · Premier déploiement avec Docker et SQLite](https://github.com/mllabonte/iris/blob/main/docs/adr/005-premier-deploiement-docker-sqlite.md) · [ADR 006 · Importer les raccordements](https://github.com/mllabonte/iris/blob/main/docs/adr/006-importer-les-raccordements.md)
+J’ai aussi documenté le déploiement initial et la manière de rapprocher un import et un brassage déjà saisi. [ADR 005 · Premier déploiement avec Docker et SQLite](https://github.com/mllabonte/iris/blob/main/docs/adr/005-premier-deploiement-docker-sqlite.md) · [ADR 006 · Importer les raccordements](https://github.com/mllabonte/iris/blob/main/docs/adr/006-importer-les-raccordements.md)
+
+Pour la 0.5, j’ai essayé de remplacer le fond du Niveau 2 après avoir rogné le haut de la page. Le nouveau cadrage pouvait déplacer l’apparence des murs sous les prises déjà placées. J’ai retenu un alignement du nouveau fond sur le repère de l’étage, avec une comparaison avant son activation, pour garder les coordonnées des prises. [ADR 007 · Valider un fond de plan avant son activation](https://github.com/mllabonte/iris/blob/main/docs/adr/007-valider-le-remplacement-d-un-fond-de-plan.md)
 
 Avant la 0.4, j’ai aussi dû vérifier ce que contenait l’ancienne branche `iris-v1` avant de repartir de la version remise. Cet épisode relie mes premières hésitations sur la publication à la décision de travailler par issue. [Repartir de main après la remise de la 0.3]({{ '/articles/repartir-de-main-apres-la-0-3/' | relative_url }})
